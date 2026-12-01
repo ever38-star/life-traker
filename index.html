@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life-So | Mi Rastreador</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>🌱 Life-So</h1>
+        <p class="subtitulo">Seguimiento de vida personal</p>
+
+        <div class="tarjeta">
+            <h2>✅ Hábitos de Hoy</h2>
+            <ul id="lista-habitos">
+                <li><input type="checkbox"> Beber agua</li>
+                <li><input type="checkbox"> Hacer ejercicio</li>
+                <li><input type="checkbox"> Estudiar</li>
+                <li><input type="checkbox"> Dormir bien</li>
+                <li><input type="checkbox"> Comer sano</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <h2>📝 Notas del Día</h2>
+            <textarea id="notas" placeholder="¿Cómo va tu día? Escribe aquí..."></textarea>
+        </div>
+
+        <div class="tarjeta">
+            <h2>📊 Progreso</h2>
+            <div class="barra-fondo">
+                <div id="barra-progreso" class="barra-llena"></div>
+            </div>
+            <p id="porcentaje">0% completado</p>
+        </div>
+
+        <button id="boton-guardar">💾 Guardar Todo</button>
+    </div>
+
+    <script src="codigo.js"></script>
+</body>
+</html>
